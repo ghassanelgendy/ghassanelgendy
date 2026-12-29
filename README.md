@@ -1,60 +1,54 @@
-<h2 align="center"><code>Hello, world! Ghassan’s here.</code> </h2>
-<p align="center">A tech savvy from Cairo University, dabbles in Cloud & Security! I Love geeking out over code, comics, and <i>coffee</i> 👨‍💻</p>
- <p align="center">
-	  <img src="https://github.com/ghassanelgendy/ghassanelgendy/assets/112765677/3f723111-6669-4a13-8052-c45b99115e46" width="38%" style="display:flex; justify-content:center;">
+<h1 align="center"><code>Hello, world!</code> I'm Ghassan.</h1>
 
-	 
+<p align="center">
+  Cairo University CS graduate building cloud infrastructure, security labs, and production automation &amp; AI systems.<br />
+  AWS &amp; GCP certified architect — still geeking out over code, homelabs, comics, and <i>coffee</i> 👨‍💻
+</p>
 
+<p align="center">
+  <img src="https://github.com/ghassanelgendy/ghassanelgendy/assets/112765677/3f723111-6669-4a13-8052-c45b99115e46" width="38%" alt="Ghassan illustration" />
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dotnet logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,terraform,docker,kubernetes,linux,cloudflare,nginx,githubactions,git&perline=10" alt="Cloud, Infra & DevOps" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,cpp,cs,dotnet,bash,powershell,github&perline=10" alt="Languages & Tools" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,bootstrap,supabase,postgres,sqlite,tauri,vercel&perline=10" alt="Web, Data & Apps" />
+</p>
 
-![github-user-contribution](https://github.com/user-attachments/assets/eba056ed-95b8-49c4-bdab-8b415f248749)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghassanelgendy/ghassanelgendy/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghassanelgendy/ghassanelgendy/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ghassanelgendy/ghassanelgendy/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
+### 📫 How to reach me
+<hr />
 
-### 📫 How to reach me:	
-<hr>
-
-  <a href="mailto:ghassanelgendyy@gmail.com">![ghassanelgendyygmail.com](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
- <a href="https://www.linkedin.com/in/ghassanelgendy/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+<p align="left">
+  <a href="https://ghassan.online" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-ghassan.online-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://ghassan.online/blog/" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-Writing-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Blog" />
+  </a>
+  <a href="https://www.linkedin.com/in/ghassan-elgendy/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:info@ghassan.app">
+    <img src="https://img.shields.io/badge/Email-info@ghassan.app-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://ghassan.online/contact/" target="_blank">
+    <img src="https://img.shields.io/badge/Contact-Book_a_Chat-4F46E5?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Contact" />
+  </a>
+</p>
 
-### ⚡ Fun facts:
-<hr>
+### ⚡ Fun facts
+<hr />
 
 - I like art.
 - I'm a fan of Marvel movies and comics. _Wakanda forever_
-- I'm an F1 enthusiast 🏎
- 
-<!--- 
-- 🌱 currently learning ...
-- 👯 looking to collaborate on ...
-- 🤔 looking for help with ...
-- 💬 Ask me about ...
---/>
+- I'm an F1 enthusiast 🏎️
