@@ -1,8 +1,8 @@
 <h1 align="center"><code>Hello, world!</code> I'm Ghassan.</h1>
 
 <p align="center">
-  Cairo University CS graduate building cloud infrastructure, security labs, and production automation &amp; AI systems.<br />
-  AWS &amp; GCP certified architect — still geeking out over code, homelabs, comics, and <i>coffee</i> 👨‍💻
+  Building cloud infrastructure, security labs, and production automation &amp; AI systems.<br />
+  AWS, Huawei &amp; GCP certified architect — still geeking out over code, homelabs, comics, and <i>coffee</i> 👨‍💻
 </p>
 
 <p align="center">
